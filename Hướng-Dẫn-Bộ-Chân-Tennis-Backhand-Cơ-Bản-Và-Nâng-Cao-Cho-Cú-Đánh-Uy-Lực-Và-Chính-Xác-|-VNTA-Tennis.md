@@ -1,0 +1,3 @@
+Video này hướng dẫn cách đánh tennis backhand cơ bản và nâng cao. Video này sẽ giúp bạn hiểu rõ hơn về bộ chân tennis backhand, cách bước chân lên và mở chân để tạo ra cú đánh mạnh mẽ và chính xác. Ngoài ra, video còn chia sẻ về cách sử dụng lực hông và xoay người để tăng thêm sức mạnh cho cú đánh. Cuối cùng, video cũng giới thiệu một số bài tập giúp bạn cải thiện kỹ thuật backhand của mình.
+Nguồn:https://www.youtube.com/watch?v=tBeHVq9RbLw&ab_channel=VNTAAcademy
+ #vntaacademy #pickleball #Baitaptennis #backhand #backhandnangcao #backhandcoban
